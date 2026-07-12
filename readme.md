@@ -1,35 +1,46 @@
-# 👋 Hi there, I'm Chris Su (@slchris) 👋
+# 👋 Hi there, I'm Chris Su (@slchris)
 
-[![](https://img.shields.io/badge/blog.plz.ac-up-brightegreen?style=for-the-badge)](https://blog.plz.ac)
+[![Blog](https://img.shields.io/badge/blog.plz.ac-up-brightgreen?style=for-the-badge)](https://blog.plz.ac)
 
-💼 VC Founder
+- 🛠️ 10+ years of experience in system administration, specializing in security, DevOps, Kubernetes, and networking
+- 🌱 Passionate about exploring cutting-edge technologies and continuously sharpening my skill set
+- 📫 Interested in my projects or expertise? Feel free to reach out or check out my latest updates!
 
-- With over 10 years of experience in system administration, I specialize in security, DevOps, Kubernetes, and networking.
+## 🔭 Currently working on
 
-🔧 Currently focused on:
+- [ ] Improving my homelab (Self-Driving) — [homelab-manifest](https://github.com/slchris/homelab-manifest)
+- [ ] DIY mainframe, inspired by IBM big iron
+- [ ] DIY satellite
+- [ ] [Qubes Air](https://github.com/slchris/qubes-air) — community implementation extending the Qubes OS isolation model to cloud and remote devices (Terraform/OpenTofu + SaltStack + Go/Svelte)
+- [ ] [Qubes Genie](https://github.com/slchris/qubes-genie) — natural language to a running Qubes OS environment — [cli](https://github.com/slchris/qubes-genie-cli) · [gui](https://github.com/slchris/qubes-genie-gui) · [mcp](https://github.com/slchris/qubes-mcp) · [train](https://github.com/slchris/qubes-genie-train)
+- [ ] Managing Qubes OS with SaltStack — [qubes-salt-config](https://github.com/slchris/qubes-salt-config)
+- [ ] Updating the Qubes OS Gentoo template — [qubes-gentoo-template](https://github.com/slchris/qubes-gentoo-template) · [qubes-builder-gentoo](https://github.com/slchris/qubes-builder-gentoo) · [qubes-gentoo](https://github.com/slchris/qubes-gentoo)
 
-- [ ] Improving homelab
+<img src="./assets/homelab_nuc.jpg" alt="Homelab NUC cluster" width="600">
 
-![](./assests/homelab_nuc.jpg)
+## ⚒️ Skills
 
-🌱 I am passionate about exploring cutting-edge technologies, continuously learning, and enhancing my skill set.
+🥪 **Linux** / 🗼 **Architecture** / 🍊 **Network Security**
 
-📫 Interested in my projects or expertise? Feel free to reach out or check out my latest updates!
+## 🔧 Tech Stack
 
-### ⚒ Skills
-🥪 **Linux** /🗼 **Architecture** / 🍊 **Network Security**
+> Systems & Infrastructure
 
-
-### 🔧 Tech Stack
-
-> Primary Skills
-
-
-[![Primary Skills](https://skillicons.dev/icons?i=vim,git,linux,nix,arch,openstack,openshift,redhat,ros,terraform,vscode,kubernetes,nginx,obsidian,ubuntu,kali,emacs,docker,debian,cloudflare,bsd,azure,aws,apple,elasticsearch,figma,firebase,gcp,github,githubactions,gitlab,grafana,ansible,heroku,jenkins,mysql,mongodb,netlify,notion,postman,prometheus,pug,rabbitmq,raspberrypi,redis,tensorflow,pytorch,opencv,qt,electron,postgres,stackoverflow)](https://skillicons.dev)
+[![Systems & Infrastructure](https://skillicons.dev/icons?i=linux,debian,arch,nix,bsd,kali,redhat,kubernetes,docker,openstack,terraform,ansible,nginx,prometheus,grafana,cloudflare,aws,azure,gcp,git,vim,emacs&perline=11)](https://skillicons.dev)
 
 > Languages
 
-[![Languages](https://skillicons.dev/icons?i=py,r,rails,go,flask,c,bash,css,html,jquery,cmake,django,flask,flutter,haskell,java,kotlin,lua,md,matlab,ocaml,perl,php,spring,sqlite,scala,swift,ts,wasm,zig)](https://skillicons.dev)
+[![Languages](https://skillicons.dev/icons?i=py,go,c,bash,lua,perl,haskell,md&perline=11)](https://skillicons.dev)
 
+## 📊 GitHub Stats
 
-乘天地之正，御六气之辩
+<p>
+  <a href="https://github.com/slchris">
+    <img src="https://github-readme-stats.vercel.app/api?username=slchris&show_icons=true&theme=transparent&hide_border=true" height="165" alt="GitHub stats">
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=slchris&layout=compact&theme=transparent&hide_border=true" height="165" alt="Top languages">
+  </a>
+</p>
+
+---
+
+<div align="center">穷且益坚，不坠青云之志</div>
