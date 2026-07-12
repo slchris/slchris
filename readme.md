@@ -36,8 +36,8 @@
 
 <p>
   <a href="https://github.com/slchris">
-    <img src="https://github-readme-stats.vercel.app/api?username=slchris&show_icons=true&theme=transparent&hide_border=true" height="165" alt="GitHub stats">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=slchris&layout=compact&theme=transparent&hide_border=true" height="165" alt="Top languages">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=slchris&theme=transparent" height="180" alt="GitHub stats">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=slchris&theme=transparent" height="180" alt="Top languages by repo">
   </a>
 </p>
 
